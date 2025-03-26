@@ -32,9 +32,6 @@ class SettingsActivity : RequireProvisioningActivity(), OnPreferenceStartFragmen
 
         setupInsets(requireViewById(R.id.main_layout))
 
-        setSupportActionBar(requireViewById(R.id.toolbar))
-        supportActionBar!!.setDisplayHomeAsUpEnabled(true)
-
         if (savedInstanceState == null && viewModel.isFirstStart) {
             // let user choose whether to restore on first start
             FirstRunFragment().show(supportFragmentManager, null)
